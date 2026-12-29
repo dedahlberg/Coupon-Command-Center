@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-29T04:38:52.629Z",
+  "generatedAt": "2026-12-29T18:55:25.677Z",
   "status": "automated-step8",
   "sourceSummary": {
     "grocerysmarts": {
       "status": "error",
       "error": "TypeError: fetch failed",
-      "refreshedAt": "2026-12-29T04:38:48.771Z"
+      "refreshedAt": "2026-12-29T18:55:23.565Z"
     },
     "kcl": {
       "status": "active",
       "count": 0,
-      "refreshedAt": "2026-12-29T04:38:49.639Z"
+      "refreshedAt": "2026-12-29T18:55:23.698Z"
     },
     "lozo": {
       "status": "active",
-      "count": 2579,
-      "refreshedAt": "2026-12-29T04:38:52.493Z",
+      "count": 2577,
+      "refreshedAt": "2026-12-29T18:55:25.547Z",
       "note": "Directory indexed; individual redemption stays with LOZO/originating providers."
     },
     "couponscom": {
       "status": "active",
-      "refreshedAt": "2026-12-29T04:38:52.629Z",
+      "refreshedAt": "2026-12-29T18:55:25.677Z",
       "note": "Provider page reachable. Printable coupon selection/phone verification/printing remains on Coupons.com."
     },
     "fetch": {
